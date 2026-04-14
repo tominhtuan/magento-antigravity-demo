@@ -1,0 +1,30 @@
+# Claude Code session state — never commit
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment secrets — never commit real env files
+magento-demo/env/*.env
+!magento-demo/env/*.env.example
+
+# Magento generated/runtime artifacts
+magento-demo/src/generated/
+magento-demo/src/pub/static/
+magento-demo/src/pub/media/
+magento-demo/src/var/
+magento-demo/src/vendor/
+
+# Composer auth (contains repo.magento.com credentials)
+magento-demo/src/var/composer_home/auth.json
+magento-demo/src/auth.json
+
+# Docker named-volume mounts that may appear locally
+magento-demo/src/.composer/

@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="vendor_googlesso"
+                 translate="label"
+                 type="text"
+                 sortOrder="400"
+                 showInDefault="1"
+                 showInWebsite="1"
+                 showInStore="1">
+            <label>Google SSO</label>
+            <tab>customer</tab>
+            <resource>Vendor_GoogleSso::config</resource>
+            <group id="general"
+                   translate="label"
+                   type="text"
+                   sortOrder="10"
+                   showInDefault="1"
+                   showInWebsite="1"
+                   showInStore="1">
+                <label>Google SSO Settings</label>
+                <field id="enabled"
+                       translate="label"
+                       type="select"
+                       sortOrder="10"
+                       showInDefault="1"
+                       showInWebsite="1"
+                       showInStore="1">
+                    <label>Enable Google SSO</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="client_id"
+                       translate="label"
+                       type="text"
+                       sortOrder="20"
+                       showInDefault="1"
+                       showInWebsite="1"
+                       showInStore="1">
+                    <label>Google Client ID</label>
+                </field>
+                <field id="client_secret"
+                       translate="label"
+                       type="obscure"
+                       sortOrder="30"
+                       showInDefault="1"
+                       showInWebsite="1"
+                       showInStore="1">
+                    <label>Google Client Secret</label>
+                    <backend_model>Magento\Config\Model\Config\Backend\Encrypted</backend_model>
+                </field>
+                <field id="redirect_uri"
+                       translate="label comment"
+                       type="text"
+                       sortOrder="40"
+                       showInDefault="1"
+                       showInWebsite="1"
+                       showInStore="1">
+                    <label>Redirect URI</label>
+                    <comment>Must match the authorized redirect URI in Google Cloud Console. Example: https://magento.test/googlesso/account/callback</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

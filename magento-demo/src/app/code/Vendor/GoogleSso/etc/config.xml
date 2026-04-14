@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <vendor_googlesso>
+            <general>
+                <enabled>0</enabled>
+                <client_id></client_id>
+                <client_secret></client_secret>
+                <redirect_uri></redirect_uri>
+            </general>
+        </vendor_googlesso>
+    </default>
+</config>

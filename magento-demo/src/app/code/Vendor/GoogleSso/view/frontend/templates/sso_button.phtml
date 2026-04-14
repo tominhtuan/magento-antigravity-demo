@@ -1,0 +1,22 @@
+<?php
+/** @var \Vendor\GoogleSso\Block\SsoButton $block */
+
+if (!$block->isEnabled()) {
+    return;
+}
+
+$loginUrl = $block->getLoginUrl();
+if (!$loginUrl) {
+    return;
+}
+?>
+<div class="google-sso-login">
+    <div class="google-sso-divider">
+        <span><?= $block->escapeHtml(__('Or')) ?></span>
+    </div>
+    <a href="<?= $block->escapeUrl($loginUrl) ?>"
+       class="action google-sso-button"
+       title="<?= $block->escapeHtmlAttr(__('Sign in with Google')) ?>">
+        <span><?= $block->escapeHtml(__('Sign in with Google')) ?></span>
+    </a>
+</div>
